@@ -1,6 +1,6 @@
 MULTICS 
 Übung01- Aufgabe 1
-T> uğçe Çetinkaya
+Tuğçe Çetinkaya
 
 EROS
 
